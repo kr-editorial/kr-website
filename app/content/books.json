@@ -374,5 +374,15 @@
     "categories": ["religioso"],
     "excerpt": "Desafios do Ministério Pastoral, de Miquéias M. Fernandes.",
     "description": ""
+  },
+  {
+    "slug": "quando-deus-fala",
+    "title": "Quando Deus Fala",
+    "author": "Uelson Martinho",
+    "cover": "/covers/quando-deus-fala.webp",
+    "format": "livro",
+    "categories": ["religioso"],
+    "excerpt": "Quando Deus Fala, de Uelson Martinho.",
+    "description": "No livro Quando Deus Fala, o autor compartilha não apenas sua experiência, mas reflexões que têm o propósito de alcançar vidas, promovendo cura, restauração e transformação por meio da Palavra de Deus."
   }
 ]
