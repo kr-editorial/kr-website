@@ -330,5 +330,16 @@
     "categories": ["religioso"],
     "excerpt": "Um comentário de Junior Zimermann sobre o livro de Ester.",
     "description": "Junior Zimermann comenta o texto bíblico de Ester e seu contexto cultural e histórico."
+  },
+  {
+    "slug": "minha-historia",
+    "title": "Minha História",
+    "subtitle": "Da escuridão do crime à luz da graça",
+    "author": "João Carlos Dutra",
+    "cover": "/covers/minha-historia.webp",
+    "format": "livro",
+    "categories": ["religioso"],
+    "excerpt": "Da escuridão do crime à luz da graça, por João Carlos Dutra.",
+    "description": ""
   }
 ]

@@ -335,5 +335,24 @@
       "É licenciado em História, possui uma segunda licenciatura em Filosofia e é bacharel em Teologia. Sua caminhada acadêmica foi enriquecida por pós-graduações em Ensino da História, Filosofia e Sociologia, e Teologia.",
       "É autor da obra Família à Luz da Bíblia. Com sólida base nas Escrituras e profundo apreço pelo saber, busca integrar fé e conhecimento, contribuir para o crescimento do Reino de Deus e edificar a Igreja por meio da escrita, da pregação e da formação de novos discípulos."
     ]
+  },
+  {
+    "slug": "joao-carlos-dutra-de-oliveira",
+    "name": "João Carlos Dutra de Oliveira",
+    "aliases": ["João Carlos Dutra"],
+    "image": "/authors/joao-carlos-dutra-de-oliveira.webp",
+    "roles": ["Presbítero"],
+    "family": {
+      "spouse": "Licia Rodrigues Gonçalves de Oliveira",
+      "children": [
+        "Larissa Santana de Oliveira",
+        "Joyce Gonçalves de Oliveira",
+        "Thalyta Gonçalves de Oliveira"
+      ]
+    },
+    "bio": [
+      "João Carlos Dutra de Oliveira é presbítero na Assembleia de Deus. Sua formação inclui cursos de escatologia, a EBOJ (Escola Bíblica de Obreiros de Joinville), o CCOM (Capacitação para Professores e Agentes de Ensino), capacitação e aperfeiçoamento de discipuladores e o ENCOEBD.",
+      "É casado com Licia Rodrigues Gonçalves de Oliveira e pai de Larissa Santana de Oliveira, Joyce Gonçalves de Oliveira e Thalyta Gonçalves de Oliveira."
+    ]
   }
 ]

@@ -112,9 +112,11 @@ export function BookDialogContent({ book }: { book: Book }) {
               ) : null}
             </div>
 
-            <DialogDescription className="text-base leading-relaxed text-pretty text-foreground">
-              {book.description}
-            </DialogDescription>
+            {book.description ? (
+              <DialogDescription className="text-base leading-relaxed text-pretty text-foreground">
+                {book.description}
+              </DialogDescription>
+            ) : null}
 
             <section className="space-y-4">
               <h3 className="text-xs font-semibold tracking-widest text-muted-foreground uppercase">
