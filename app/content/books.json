@@ -273,7 +273,7 @@
     "excerpt": "O primeiro volume de reflexões e rabiscos inspirados no céu.",
     "description": "Rabiscos do Céu — Volume 1, de Diego Marin, reúne reflexões que nascem da contemplação e da fé. Uma leitura para quem busca palavras simples com peso espiritual.",
     "featured": false,
-    "relatedSlugs": ["rabiscos-do-ceu-volume-2", "igrejas-doentes"]
+    "relatedSlugs": ["rabiscos-do-ceu-volume-2", "rabiscos-do-ceu-volume-3", "igrejas-doentes"]
   },
   {
     "slug": "rabiscos-do-ceu-volume-2",
@@ -286,7 +286,19 @@
     "excerpt": "O segundo volume da série Rabiscos do Céu, de Diego Marin.",
     "description": "Rabiscos do Céu — Volume 2 dá continuidade às reflexões de Diego Marin. Mais uma coletânea de textos que apontam para o céu com linguagem acessível e tom pastoral.",
     "featured": false,
-    "relatedSlugs": ["rabiscos-do-ceu-volume-1", "igrejas-doentes"]
+    "relatedSlugs": ["rabiscos-do-ceu-volume-1", "rabiscos-do-ceu-volume-3", "igrejas-doentes"]
+  },
+  {
+    "slug": "rabiscos-do-ceu-volume-3",
+    "title": "Rabiscos do Céu",
+    "subtitle": "Volume 3",
+    "author": "Diego Marin",
+    "cover": "/covers/rabiscos-do-ceu-volume-3.webp",
+    "format": "livro",
+    "categories": ["religioso"],
+    "excerpt": "Devocional diário sobre os Salmos.",
+    "description": "Devocional diário sobre os Salmos.",
+    "relatedSlugs": ["rabiscos-do-ceu-volume-1", "rabiscos-do-ceu-volume-2"]
   },
   {
     "slug": "relatos-missionarios",
