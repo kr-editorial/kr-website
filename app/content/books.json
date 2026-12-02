@@ -309,5 +309,26 @@
     "categories": ["religioso"],
     "excerpt": "Improvável, Porém Escolhido, de André Bento.",
     "description": "Improvável, Porém Escolhido é um livro do pastor André Bento, de Joinville (SC)."
+  },
+  {
+    "slug": "familia-a-luz-da-biblia",
+    "title": "Família à Luz da Bíblia",
+    "author": "Junior Zimermann",
+    "cover": "/covers/familia-a-luz-da-biblia.webp",
+    "format": "livro",
+    "categories": ["religioso"],
+    "excerpt": "A família sob a perspectiva das Escrituras.",
+    "description": "Em Família à Luz da Bíblia, Junior Zimermann aborda a família a partir das Escrituras."
+  },
+  {
+    "slug": "livro-de-ester",
+    "title": "Livro de Ester",
+    "subtitle": "Comentário Bíblico, Cultural e Histórico",
+    "author": "Junior Zimermann",
+    "cover": "/covers/livro-de-ester.webp",
+    "format": "livro",
+    "categories": ["religioso"],
+    "excerpt": "Um comentário de Junior Zimermann sobre o livro de Ester.",
+    "description": "Junior Zimermann comenta o texto bíblico de Ester e seu contexto cultural e histórico."
   }
 ]
