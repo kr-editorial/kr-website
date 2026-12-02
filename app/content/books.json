@@ -299,5 +299,15 @@
     "description": "Relatos Missionários, de Daniel Steinhauser, reúne testemunhos da vida no campo. A obra aproxima o leitor da missão — das casas, dos caminhos e das histórias que nascem quando o Evangelho é anunciado.",
     "featured": true,
     "relatedSlugs": ["da-rede-ao-reino", "prossigo-para-o-alvo"]
+  },
+  {
+    "slug": "improvavel-porem-escolhido",
+    "title": "Improvável, Porém Escolhido",
+    "author": "André Bento",
+    "cover": "/covers/improvavel-porem-escolhido.webp",
+    "format": "livro",
+    "categories": ["religioso"],
+    "excerpt": "Improvável, Porém Escolhido, de André Bento.",
+    "description": "Improvável, Porém Escolhido é um livro do pastor André Bento, de Joinville (SC)."
   }
 ]

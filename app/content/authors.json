@@ -306,5 +306,22 @@
       "É Pastor Presidente Executivo da Assembleia de Deus do campo ADBRÁS Piracicaba, em Caruaru.",
       "Formado em Capelania, Missiologia e Médio em Teologia, atualmente está cursando Administração."
     ]
+  },
+  {
+    "slug": "andre-bento",
+    "name": "André Bento",
+    "aliases": ["André Bento"],
+    "image": "/authors/andre-bento.webp",
+    "roles": ["Pastor auxiliar"],
+    "location": "Joinville/SC",
+    "family": {
+      "spouse": "Rosely Bento",
+      "children": ["Milena Bento"]
+    },
+    "bio": [
+      "André Bento é casado com Rosely Bento e é pai de Milena Bento. É bacharel em Teologia e tem formação em Administração, Marketing, Psicologia Pastoral e Gastronomia.",
+      "É pastor auxiliar das Assembleias de Deus em Joinville (SC), 2º coordenador da UNIAADJO e coordenador da UAADESCP na 4ª Região. Em âmbito estadual, integra a coordenação geral da UAADESCP e do ENFOQUE.",
+      "É pastor convencionado à CIADESCP (Convenção das Assembleias de Deus de Santa Catarina e Sudoeste do Paraná)."
+    ]
   }
 ]
