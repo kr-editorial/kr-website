@@ -341,5 +341,26 @@
     "categories": ["religioso"],
     "excerpt": "Da escuridão do crime à luz da graça, por João Carlos Dutra.",
     "description": ""
+  },
+  {
+    "slug": "criador-criacao-e-criatura",
+    "title": "Criador, Criação e Criatura",
+    "subtitle": "Reflexões teológicas acerca do princípio",
+    "author": "Miquéias M. Fernandes",
+    "cover": "/covers/criador-criacao-e-criatura.webp",
+    "format": "livro",
+    "categories": ["religioso"],
+    "excerpt": "Reflexões teológicas acerca do princípio.",
+    "description": ""
+  },
+  {
+    "slug": "desafios-do-ministerio-pastoral",
+    "title": "Desafios do Ministério Pastoral",
+    "author": "Miquéias M. Fernandes",
+    "cover": "/covers/desafios-do-ministerio-pastoral.webp",
+    "format": "livro",
+    "categories": ["religioso"],
+    "excerpt": "Desafios do Ministério Pastoral, de Miquéias M. Fernandes.",
+    "description": ""
   }
 ]

@@ -354,5 +354,28 @@
       "João Carlos Dutra de Oliveira é presbítero na Assembleia de Deus. Sua formação inclui cursos de escatologia, a EBOJ (Escola Bíblica de Obreiros de Joinville), o CCOM (Capacitação para Professores e Agentes de Ensino), capacitação e aperfeiçoamento de discipuladores e o ENCOEBD.",
       "É casado com Licia Rodrigues Gonçalves de Oliveira e pai de Larissa Santana de Oliveira, Joyce Gonçalves de Oliveira e Thalyta Gonçalves de Oliveira."
     ]
+  },
+  {
+    "slug": "miqueias-de-melo-fernandes",
+    "name": "Miquéias de Melo Fernandes",
+    "aliases": ["Miquéias M. Fernandes", "Miquéias de Melo"],
+    "image": "/authors/miqueias-de-melo-fernandes.webp",
+    "roles": ["Pastor setorial", "Evangelista"],
+    "location": "Joinville/SC",
+    "born": {
+      "date": "1988-02-03",
+      "place": "São Luiz Gonzaga/RS"
+    },
+    "family": {
+      "spouse": "Jéssica Cordeiro dos Santos Fernandes",
+      "children": ["Catarina", "Benjamim", "Gabriela"],
+      "marriedYears": 16
+    },
+    "bio": [
+      "Miquéias de Melo Fernandes nasceu em 3 de fevereiro de 1988, em São Luiz Gonzaga, no Rio Grande do Sul. É filho de Paulo Martins Fernandes e Neiva Maria. É casado há 16 anos com Jéssica Cordeiro dos Santos Fernandes e é pai de Catarina, Benjamim e Gabriela.",
+      "Concluiu os cursos livres de Teologia de nível básico e médio pela Faculdade Refidim e pelo Instituto IBADEP. Graduou-se em Teologia pela Faculdade Refidim de Joinville (SC).",
+      "Iniciou seu ministério em Brusque (SC), primeiro como obreiro voluntário e depois como missionário, dirigindo várias congregações. Entre 2015 e 2019, atuou como missionário no Paraguai e no Brasil. Em 2019, foi integrado como presbítero na CIADESCP (Convenção das Igrejas Evangélicas Assembleia de Deus do Estado de Santa Catarina e Sudoeste do Paraná). Em 2023, foi ordenado ao ministério de evangelista pela mesma convenção.",
+      "Foi pastor vice-presidente da igreja em Palmitos, São Lourenço do Oeste e Otacílio Costa, em Santa Catarina. Atualmente, serve à IEADJO como pastor do setor 34, na IEADJO Jardim Karina."
+    ]
   }
 ]
